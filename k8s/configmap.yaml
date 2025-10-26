@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: srg20-config
+  namespace: srg20-api
+data:
+  PORT: "3000"
+  REDIS_HOST: "redis-service"
+  REDIS_PORT: "6379"
+  CACHE_TTL: "3600"
+  MAX_CONCURRENT_REQUESTS: "10"
+  MAX_RETRIES: "3"
